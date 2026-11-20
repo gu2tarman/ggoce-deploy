@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "released": "2026-11-11T06:25:54Z",
-  "notes": "런처 자체 업데이트 방식 변경: 임시 폴더·스크립트 없이 설치 폴더에서 직접 교체 (0.3.1 백신 오탐 대응)",
-  "url": "https://github.com/gu2tarman/GGOLauncher/releases/download/v0.3.2/GGOLauncher.exe",
-  "size": 8057856,
-  "sha256": "7f2bfa870fa60248e74f80cf0a33304910cb54577dea7a18b4afa7579c69fca5"
+  "version": "0.3.3",
+  "released": "2026-11-20T23:45:43Z",
+  "notes": "마고 서버 주소를 margo.25942594.xyz로 변경, 기존 마고 IP 프로필 자동 전환",
+  "url": "https://github.com/gu2tarman/GGOLauncher/releases/download/v0.3.3/GGOLauncher.exe",
+  "size": 8070656,
+  "sha256": "95ae5d93d054a910a6affd0e4be6ef37c8ed9bbf484061ef19e6a61fe5af8f19"
 }

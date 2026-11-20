@@ -108,6 +108,15 @@
   ],
   "ggouo": [
     {
+      "id": "2026-11-21-launcher-033-margo-domain",
+      "title": "GGO Custom 런처 0.3.3 업데이트 안내",
+      "date": "2026-11-21",
+      "severity": "normal",
+      "url": "https://github.com/gu2tarman/GGOLauncher/releases/tag/v0.3.3",
+      "url_label": "전체 패치노트 보기",
+      "body_md": "**GGO Custom 런처 v0.3.3** 업데이트가 배포되었습니다.\n\n마고 서버 주소 변경에 맞춰 프로필 서버 설정을 자동으로 바꿔 드립니다.\n- **새 마고 주소**: 서버 선택에서 「마고 (Margo)」를 고르면 `margo.25942594.xyz`가 채워집니다.\n- **기존 프로필 자동 전환**: 예전 마고 IP(`222.102.202.108`)로 저장된 프로필은 런처를 실행하면 새 주소로 바뀝니다. 프로필을 직접 고칠 필요가 없습니다.\n\n런처를 실행하면 자동으로 업데이트 안내가 표시됩니다."
+    },
+    {
       "id": "2026-11-11-launcher-032-inplace-update",
       "title": "GGO Custom 런처 0.3.2 업데이트 안내",
       "date": "2026-11-11",
