@@ -18,6 +18,17 @@ function Get-RequiredClientFiles {
     )
 }
 
+# Content folders shipped with the client but NOT part of the required inventory
+# (so older packages without them still count as complete for reuse). Wildcard
+# patterns relative to the build folder; when the build has no match, the files
+# are carried over from the previous complete package so a later release never
+# drops them from the manifest.
+#   Skins/OrbHud/<id>/<file>  — official orb HUD skins (1.6.3.5+). User-added skin
+#   folders are not in the manifest and the launcher updater never deletes them.
+function Get-OptionalClientPatterns {
+    @('Skins/OrbHud/*/*')
+}
+
 # Files taken from the previous complete package instead of the build output.
 # ClassicUO.exe (NAOT loader) rebuilds with a different hash even when its source is
 # unchanged; shipping the rebuild would make every client re-download it.

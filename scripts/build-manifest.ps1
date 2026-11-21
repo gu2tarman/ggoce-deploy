@@ -33,7 +33,7 @@ param(
 $ErrorActionPreference = "Stop"
 . (Join-Path $PSScriptRoot 'client-package.ps1')
 if (-not $Include) {
-    $Include = @(Get-RequiredClientFiles | Where-Object { $_ -ne 'version.txt' })
+    $Include = @(Get-RequiredClientFiles | Where-Object { $_ -ne 'version.txt' }) + @(Get-OptionalClientPatterns)
 }
 
 function To-NormalizedRelativePath([string]$Path) {
@@ -73,9 +73,18 @@ foreach ($entry in $Include) {
     $fullPattern = Join-Path $resolvedBuildPath $localPattern
 
     if ($normalized.Contains("*") -or $normalized.Contains("?")) {
-        $matches = Get-ChildItem -Path $fullPattern -File
+        $root = $resolvedBuildPath
+        $matches = @(Get-ChildItem -Path $fullPattern -File -ErrorAction SilentlyContinue)
+        # Not in this build (e.g. content folders the NAOT build never outputs): carry over from the previous package
+        if ($matches.Count -eq 0 -and $prev) {
+            $matches = @(Get-ChildItem -Path (Join-Path $prev.Path $localPattern) -File -ErrorAction SilentlyContinue)
+            if ($matches.Count -gt 0) {
+                $root = $prev.Path
+                Write-Host "  = $normalized ($($matches.Count) files) not in build output; carried over from v$($prev.Name)" -ForegroundColor Yellow
+            }
+        }
         foreach ($match in $matches) {
-            $rel = [System.IO.Path]::GetRelativePath($resolvedBuildPath, $match.FullName)
+            $rel = [System.IO.Path]::GetRelativePath($root, $match.FullName)
             $rel = To-NormalizedRelativePath $rel
             $fileMap[$rel] = $match.FullName
         }
