@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "beekeeper_a",
+ "name": {
+  "ko": "양봉 길드 (A)",
+  "en": "Beekeepers (A)"
+ },
+ "category": "guild",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2156,
+  570
+ ],
+ "attach_y": 7,
+ "life": [
+  171.8,
+  140.7,
+  110.5
+ ],
+ "mana": [
+  1984.1,
+  140.8,
+  110.0
+ ],
+ "console": [
+  282,
+  34,
+  1828,
+  216
+ ],
+ "center": [
+  860,
+  1296
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2156,
+ "well": [
+  0.0,
+  -4.0
+ ]
+}

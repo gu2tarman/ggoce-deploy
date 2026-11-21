@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "holy",
+ "name": {
+  "ko": "성기사의 빛",
+  "en": "Paladin's Light"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2149,
+  502
+ ],
+ "attach_y": 18,
+ "life": [
+  169.2,
+  158.9,
+  110.0
+ ],
+ "mana": [
+  1978.3,
+  158.9,
+  110.5
+ ],
+ "console": [
+  312,
+  51,
+  1835,
+  230
+ ],
+ "center": [
+  890,
+  1258
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2149,
+ "well": [
+  0.0,
+  0.0
+ ]
+}

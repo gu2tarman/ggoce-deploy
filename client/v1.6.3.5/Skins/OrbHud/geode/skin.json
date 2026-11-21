@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "geode",
+ "name": {
+  "ko": "수정 정동",
+  "en": "Crystal Geode"
+ },
+ "category": "nature",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2203,
+  499
+ ],
+ "attach_y": 25,
+ "life": [
+  171.2,
+  164.6,
+  110.5
+ ],
+ "mana": [
+  2030.9,
+  164.9,
+  110.0
+ ],
+ "console": [
+  313,
+  49,
+  1886,
+  242
+ ],
+ "center": [
+  976,
+  1227
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2203,
+ "well": [
+  0.0,
+  -5.5
+ ]
+}

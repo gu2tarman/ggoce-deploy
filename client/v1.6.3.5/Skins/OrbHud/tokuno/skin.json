@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "tokuno",
+ "name": {
+  "ko": "토쿠노 섬",
+  "en": "Tokuno"
+ },
+ "category": "kingdom",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2126,
+  583
+ ],
+ "attach_y": 15,
+ "life": [
+  172.1,
+  152.4,
+  110.0
+ ],
+ "mana": [
+  1952.4,
+  152.5,
+  110.5
+ ],
+ "console": [
+  285,
+  40,
+  1840,
+  225
+ ],
+ "center": [
+  829,
+  1296
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2126,
+ "well": [
+  0.5,
+  -2.5
+ ]
+}

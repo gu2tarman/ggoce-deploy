@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "frost",
+ "name": {
+  "ko": "얼음 던전",
+  "en": "Ice Dungeon"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1984,
+  524
+ ],
+ "attach_y": 8,
+ "life": [
+  176.1,
+  172.6,
+  110.0
+ ],
+ "mana": [
+  1808.7,
+  172.1,
+  110.5
+ ],
+ "console": [
+  282,
+  46,
+  1651,
+  239
+ ],
+ "center": [
+  975,
+  1009
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 505,
+  "x1": 975
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1009,
+  "x1": 1479
+ },
+ "min_width": 1044,
+ "well": [
+  -0.5,
+  -1.0
+ ]
+}

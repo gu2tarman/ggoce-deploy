@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "alchemist",
+ "name": {
+  "ko": "연금술 공방",
+  "en": "Alchemist Workshop"
+ },
+ "category": "guild",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1985,
+  616
+ ],
+ "attach_y": 5,
+ "life": [
+  174.8,
+  139.2,
+  110.5
+ ],
+ "mana": [
+  1816.7,
+  139.2,
+  110.0
+ ],
+ "console": [
+  301,
+  50,
+  1680,
+  224
+ ],
+ "center": [
+  847,
+  1141
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 424,
+  "x1": 818
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1169,
+  "x1": 1563
+ },
+ "min_width": 1197,
+ "well": [
+  0.0,
+  -3.5
+ ]
+}

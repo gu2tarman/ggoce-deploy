@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "skarabrae",
+ "name": {
+  "ko": "스카라 브레 유령",
+  "en": "Haunted Skara Brae"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2149,
+  542
+ ],
+ "attach_y": 8,
+ "life": [
+  175.7,
+  144.2,
+  110.0
+ ],
+ "mana": [
+  1969.3,
+  143.1,
+  110.5
+ ],
+ "console": [
+  338,
+  41,
+  1808,
+  223
+ ],
+ "center": [
+  995,
+  1149
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2149,
+ "well": [
+  0.5,
+  -2.0
+ ]
+}

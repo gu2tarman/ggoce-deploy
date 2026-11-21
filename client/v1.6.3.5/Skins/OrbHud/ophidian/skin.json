@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "ophidian",
+ "name": {
+  "ko": "오피디안 뱀 신전",
+  "en": "Ophidian Temple"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2200,
+  648
+ ],
+ "attach_y": 36,
+ "life": [
+  212.5,
+  219.0,
+  110.5
+ ],
+ "mana": [
+  1985.9,
+  218.8,
+  110.5
+ ],
+ "console": [
+  384,
+  108,
+  1842,
+  277
+ ],
+ "center": [
+  1064,
+  1141
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 614,
+  "x1": 974
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1236,
+  "x1": 1596
+ },
+ "min_width": 1480,
+ "well": [
+  -3.0,
+  -1.0
+ ]
+}

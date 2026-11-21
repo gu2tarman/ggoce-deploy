@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "astral",
+ "name": {
+  "ko": "별자리 밤하늘",
+  "en": "Astral Night"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2064,
+  663
+ ],
+ "attach_y": 17,
+ "life": [
+  173.5,
+  161.4,
+  110.5
+ ],
+ "mana": [
+  1894.4,
+  161.8,
+  110.0
+ ],
+ "console": [
+  324,
+  86,
+  1743,
+  232
+ ],
+ "center": [
+  1008,
+  1056
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 482,
+  "x1": 816
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1246,
+  "x1": 1580
+ },
+ "min_width": 1396,
+ "well": [
+  -2.0,
+  -3.0
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "cathedral",
+ "name": {
+  "ko": "스테인드글라스 대성당",
+  "en": "Cathedral"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2155,
+  560
+ ],
+ "attach_y": 14,
+ "life": [
+  172.0,
+  160.1,
+  110.5
+ ],
+ "mana": [
+  1982.3,
+  160.8,
+  110.5
+ ],
+ "console": [
+  280,
+  52,
+  1844,
+  228
+ ],
+ "center": [
+  1009,
+  1146
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2155,
+ "well": [
+  0.0,
+  -1.5
+ ]
+}

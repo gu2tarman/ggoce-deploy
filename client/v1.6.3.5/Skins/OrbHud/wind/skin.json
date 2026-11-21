@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "wind",
+ "name": {
+  "ko": "마법 도시 윈드",
+  "en": "City of Wind"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2146,
+  606
+ ],
+ "attach_y": 14,
+ "life": [
+  172.8,
+  157.9,
+  110.5
+ ],
+ "mana": [
+  1972.6,
+  158.0,
+  110.5
+ ],
+ "console": [
+  298,
+  46,
+  1841,
+  229
+ ],
+ "center": [
+  934,
+  1212
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2146,
+ "well": [
+  -1.0,
+  -2.5
+ ]
+}

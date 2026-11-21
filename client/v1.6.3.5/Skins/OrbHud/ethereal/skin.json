@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "ethereal",
+ "name": {
+  "ko": "영체 빛",
+  "en": "Ethereal Light"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2226,
+  613
+ ],
+ "attach_y": 20,
+ "life": [
+  180.7,
+  162.7,
+  110.5
+ ],
+ "mana": [
+  2044.2,
+  162.7,
+  110.5
+ ],
+ "console": [
+  337,
+  51,
+  1887,
+  234
+ ],
+ "center": [
+  902,
+  1322
+ ],
+ "left": {
+  "mode": "stretch",
+  "x0": 406,
+  "x1": 446
+ },
+ "right": {
+  "mode": "stretch",
+  "x0": 1782,
+  "x1": 1822
+ },
+ "min_width": 2146,
+ "well": [
+  0.5,
+  0.0
+ ]
+}

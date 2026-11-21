@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "tamer",
+ "name": {
+  "ko": "테이머 산장",
+  "en": "Tamers' Lodge"
+ },
+ "category": "guild",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1962,
+  631
+ ],
+ "attach_y": 12,
+ "life": [
+  167.4,
+  145.9,
+  110.5
+ ],
+ "mana": [
+  1790.9,
+  146.4,
+  110.0
+ ],
+ "console": [
+  278,
+  78,
+  1648,
+  219
+ ],
+ "center": [
+  957,
+  1005
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 375,
+  "x1": 769
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1189,
+  "x1": 1583
+ },
+ "min_width": 1174,
+ "well": [
+  0.5,
+  -4.0
+ ]
+}

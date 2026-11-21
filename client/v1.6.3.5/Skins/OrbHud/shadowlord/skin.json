@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "shadowlord",
+ "name": {
+  "ko": "그림자 군주",
+  "en": "Shadowlords"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1879,
+  512
+ ],
+ "attach_y": 34,
+ "life": [
+  161.3,
+  163.1,
+  110.5
+ ],
+ "mana": [
+  1719.1,
+  163.1,
+  110.0
+ ],
+ "console": [
+  271,
+  64,
+  1599,
+  238
+ ],
+ "center": [
+  890,
+  989
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 1879,
+ "well": [
+  -0.5,
+  -0.5
+ ]
+}

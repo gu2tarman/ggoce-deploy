@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "hythloth",
+ "name": {
+  "ko": "히쓰로스",
+  "en": "Hythloth"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2135,
+  474
+ ],
+ "attach_y": 7,
+ "life": [
+  178.4,
+  133.4,
+  110.0
+ ],
+ "mana": [
+  1960.5,
+  133.3,
+  110.5
+ ],
+ "console": [
+  334,
+  32,
+  1801,
+  215
+ ],
+ "center": [
+  990,
+  1149
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 546,
+  "x1": 768
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1371,
+  "x1": 1593
+ },
+ "min_width": 1691,
+ "well": [
+  0.5,
+  0.5
+ ]
+}

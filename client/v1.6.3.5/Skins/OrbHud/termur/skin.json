@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "termur",
+ "name": {
+  "ko": "테르 무르",
+  "en": "Ter Mur"
+ },
+ "category": "kingdom",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1998,
+  609
+ ],
+ "attach_y": 6,
+ "life": [
+  174.8,
+  147.4,
+  110.5
+ ],
+ "mana": [
+  1822.5,
+  147.6,
+  110.5
+ ],
+ "console": [
+  287,
+  54,
+  1686,
+  232
+ ],
+ "center": [
+  921,
+  1078
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 439,
+  "x1": 819
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1179,
+  "x1": 1559
+ },
+ "min_width": 1238,
+ "well": [
+  1.0,
+  -3.5
+ ]
+}

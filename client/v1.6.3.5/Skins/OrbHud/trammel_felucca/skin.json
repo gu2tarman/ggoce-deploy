@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "trammel_felucca",
+ "name": {
+  "ko": "트라멜·펠루카",
+  "en": "Trammel & Felucca"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1993,
+  648
+ ],
+ "attach_y": 18,
+ "life": [
+  170.5,
+  159.7,
+  108.0
+ ],
+ "mana": [
+  1822.4,
+  154.2,
+  112.5
+ ],
+ "console": [
+  283,
+  93,
+  1710,
+  230
+ ],
+ "center": [
+  971,
+  1021
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 1993,
+ "well": [
+  3.0,
+  -4.5
+ ]
+}

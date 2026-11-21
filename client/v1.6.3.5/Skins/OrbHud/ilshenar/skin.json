@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "ilshenar",
+ "name": {
+  "ko": "일셰나르 유적",
+  "en": "Ilshenar Ruins"
+ },
+ "category": "nature",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1981,
+  639
+ ],
+ "attach_y": 22,
+ "life": [
+  164.9,
+  159.7,
+  110.2
+ ],
+ "mana": [
+  1815.1,
+  160.2,
+  110.0
+ ],
+ "console": [
+  311,
+  64,
+  1667,
+  235
+ ],
+ "center": [
+  980,
+  1000
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 546,
+  "x1": 774
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1211,
+  "x1": 1439
+ },
+ "min_width": 1525,
+ "well": [
+  -3.0,
+  0.5
+ ]
+}

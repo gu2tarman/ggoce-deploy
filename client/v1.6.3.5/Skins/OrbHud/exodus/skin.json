@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "exodus",
+ "name": {
+  "ko": "엑소더스 기계",
+  "en": "Exodus"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2191,
+  573
+ ],
+ "attach_y": 8,
+ "life": [
+  161.9,
+  151.3,
+  110.0
+ ],
+ "mana": [
+  2027.8,
+  151.9,
+  110.5
+ ],
+ "console": [
+  273,
+  39,
+  1914,
+  228
+ ],
+ "center": [
+  978,
+  1212
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 496,
+  "x1": 592
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1597,
+  "x1": 1693
+ },
+ "min_width": 1999,
+ "well": [
+  0.5,
+  1.0
+ ]
+}

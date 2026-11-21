@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "bard",
+ "name": {
+  "ko": "음유시인 길드",
+  "en": "Bards' Guild"
+ },
+ "category": "guild",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1974,
+  627
+ ],
+ "attach_y": 15,
+ "life": [
+  169.6,
+  151.4,
+  110.0
+ ],
+ "mana": [
+  1801.4,
+  151.8,
+  110.0
+ ],
+ "console": [
+  282,
+  83,
+  1658,
+  225
+ ],
+ "center": [
+  963,
+  1011
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 371,
+  "x1": 851
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1121,
+  "x1": 1601
+ },
+ "min_width": 1014,
+ "well": [
+  -1.5,
+  -1.5
+ ]
+}

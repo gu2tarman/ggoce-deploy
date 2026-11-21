@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "lycaeum",
+ "name": {
+  "ko": "라이시엄 도서관",
+  "en": "Lycaeum"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2226,
+  574
+ ],
+ "attach_y": 9,
+ "life": [
+  182.3,
+  155.3,
+  110.0
+ ],
+ "mana": [
+  2041.8,
+  155.1,
+  110.5
+ ],
+ "console": [
+  333,
+  47,
+  1890,
+  235
+ ],
+ "center": [
+  993,
+  1232
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 604,
+  "x1": 660
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1564,
+  "x1": 1620
+ },
+ "min_width": 2114,
+ "well": [
+  -4.5,
+  -3.0
+ ]
+}

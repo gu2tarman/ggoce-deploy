@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "serpentshold",
+ "name": {
+  "ko": "서펀트 홀드 기사단",
+  "en": "Serpent's Hold"
+ },
+ "category": "kingdom",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1979,
+  613
+ ],
+ "attach_y": 7,
+ "life": [
+  167.6,
+  149.8,
+  110.0
+ ],
+ "mana": [
+  1809.5,
+  149.8,
+  110.5
+ ],
+ "console": [
+  299,
+  55,
+  1661,
+  228
+ ],
+ "center": [
+  907,
+  1069
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 1979,
+ "well": [
+  -0.5,
+  -1.5
+ ]
+}

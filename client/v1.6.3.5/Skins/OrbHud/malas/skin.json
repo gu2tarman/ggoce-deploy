@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "malas",
+ "name": {
+  "ko": "말라스 루나·움브라",
+  "en": "Malas: Luna & Umbra"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2002,
+  631
+ ],
+ "attach_y": 19,
+ "life": [
+  175.5,
+  160.9,
+  107.5
+ ],
+ "mana": [
+  1830.1,
+  155.4,
+  113.0
+ ],
+ "console": [
+  322,
+  70,
+  1683,
+  235
+ ],
+ "center": [
+  978,
+  1026
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 382,
+  "x1": 888
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1116,
+  "x1": 1622
+ },
+ "min_width": 990,
+ "well": [
+  1.5,
+  -2.0
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "jhelom",
+ "name": {
+  "ko": "젤롬 투기장",
+  "en": "Jhelom Arena"
+ },
+ "category": "kingdom",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2162,
+  616
+ ],
+ "attach_y": 17,
+ "life": [
+  169.3,
+  153.3,
+  110.0
+ ],
+ "mana": [
+  1992.4,
+  153.6,
+  110.0
+ ],
+ "console": [
+  324,
+  46,
+  1836,
+  230
+ ],
+ "center": [
+  964,
+  1196
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 398,
+  "x1": 542
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1618,
+  "x1": 1762
+ },
+ "min_width": 1874,
+ "well": [
+  1.0,
+  -5.0
+ ]
+}

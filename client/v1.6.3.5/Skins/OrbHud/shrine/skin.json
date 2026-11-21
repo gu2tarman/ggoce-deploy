@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "id": "shrine",
+ "name": {
+  "ko": "영성의 성소",
+  "en": "Shrine of Spirituality"
+ },
+ "category": "mystic",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2043,
+  648
+ ],
+ "attach_y": 17,
+ "life": [
+  175.3,
+  163.0,
+  110.0
+ ],
+ "mana": [
+  1867.3,
+  163.1,
+  110.0
+ ],
+ "console": [
+  325,
+  88,
+  1719,
+  231
+ ],
+ "center": [
+  997,
+  1045
+ ],
+ "left": {
+  "mode": "tile",
+  "x0": 390,
+  "x1": 428
+ },
+ "right": {
+  "mode": "tile",
+  "x0": 1615,
+  "x1": 1653
+ },
+ "min_width": 1967,
+ "well": [
+  0.5,
+  0.5
+ ]
+}

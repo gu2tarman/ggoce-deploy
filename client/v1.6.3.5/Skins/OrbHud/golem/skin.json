@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "golem",
+ "name": {
+  "ko": "돌 골렘",
+  "en": "Stone Golem"
+ },
+ "category": "nature",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2150,
+  497
+ ],
+ "attach_y": 21,
+ "life": [
+  167.4,
+  158.2,
+  110.0
+ ],
+ "mana": [
+  1986.4,
+  158.2,
+  110.5
+ ],
+ "console": [
+  288,
+  41,
+  1867,
+  227
+ ],
+ "center": [
+  888,
+  1268
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2150,
+ "well": [
+  -0.5,
+  -3.5
+ ]
+}

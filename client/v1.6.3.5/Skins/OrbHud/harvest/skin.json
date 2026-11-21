@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "harvest",
+ "name": {
+  "ko": "가을 수확제",
+  "en": "Harvest Festival"
+ },
+ "category": "nature",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  2248,
+  554
+ ],
+ "attach_y": 9,
+ "life": [
+  193.8,
+  147.7,
+  110.2
+ ],
+ "mana": [
+  2055.7,
+  148.2,
+  110.0
+ ],
+ "console": [
+  305,
+  43,
+  1939,
+  216
+ ],
+ "center": [
+  954,
+  1284
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 2248,
+ "well": [
+  -4.0,
+  -3.0
+ ]
+}

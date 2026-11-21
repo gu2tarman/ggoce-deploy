@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "id": "orcish",
+ "name": {
+  "ko": "오크 전투 진영",
+  "en": "Orc War Camp"
+ },
+ "category": "dark",
+ "author": "GGO",
+ "version": 1,
+ "size": [
+  1998,
+  633
+ ],
+ "attach_y": 15,
+ "life": [
+  167.6,
+  150.7,
+  110.5
+ ],
+ "mana": [
+  1827.0,
+  150.8,
+  110.0
+ ],
+ "console": [
+  303,
+  54,
+  1690,
+  235
+ ],
+ "center": [
+  939,
+  1061
+ ],
+ "left": null,
+ "right": null,
+ "min_width": 1998,
+ "well": [
+  1.0,
+  -4.0
+ ]
+}
