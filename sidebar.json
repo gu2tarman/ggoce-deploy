@@ -19,9 +19,9 @@
   ],
   "featured": {
     "title": "UO 챔피언 서바이버",
-    "subtitle": "시즌 2 · 릭토르의 시련 TEST 오픈",
+    "subtitle": "시즌 3 · 둠의 성소 TEST 오픈",
     "url": "https://uo-survivor.pages.dev/?code=luna-48e8dr",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/gu2tarman/ggoce-deploy/main/assets/survivor-s3-card.jpg",
     "hall": true
   }
 }
